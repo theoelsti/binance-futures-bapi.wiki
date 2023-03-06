@@ -3,7 +3,7 @@ Welcome to the binance-futures-api wiki!
 * [tradeType](tradeType)
 
 ## [Api](Api)
-* [Leaderboard](Leaderboard)
+* [getLeaderboardRank](getLeaderboardRank)
 * [PositionStatus](PositionStatus)
 * [getAssetLogo](getAssetLogo)
 * [Currency](Currency)
