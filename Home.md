@@ -3,7 +3,6 @@ Welcome to the binance-futures-api wiki!
 * [tradeType](tradeType)
 
 ## [Api](Api)
-* [currency](currency)
 * [getAssetLogo](getAssetLogo)
 * [getOtherLeaderboardBaseInfo](getOtherLeaderboardBaseInfo)
 * [getOtherPerformance](getOtherPerformance)
