@@ -24,8 +24,7 @@ May have differents values depending on the results timeframe you want.
 ### statisticsType
 Changes the results from **R**eturn **O**n **I**nvestment (%) to **P**rofits '**N** **L**osses ($)
 ### tradeType
-Changes the trade type : Perpetual futures support up to 125x leverage, while delivery futures only support up to 20x leverage
-
+Explained [Here ](tradeType)
 ## Response
 > This is just an example user. 
 ```
