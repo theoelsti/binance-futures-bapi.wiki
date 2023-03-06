@@ -4,7 +4,7 @@ Welcome to the binance-futures-api wiki!
 
 ## [Api](Api)
 * [getLeaderboardRank](getLeaderboardRank)
-* [PositionStatus](PositionStatus)
+* [getPositionStatus](getPositionStatus)
 * [getAssetLogo](getAssetLogo)
 * [Currency](Currency)
 * [getOtherPerformance](getOtherPerformance)
