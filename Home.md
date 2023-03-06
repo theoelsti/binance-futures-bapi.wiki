@@ -7,5 +7,5 @@ Welcome to the binance-futures-api wiki!
 * [tradeType](tradeType)
 
 ## [Api](Api)
-* Leaderboard
-* Position Status
+* [Leaderboard](Leaderboard)
+* [Position Status](Position Status)
