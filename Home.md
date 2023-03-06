@@ -1,8 +1,4 @@
 Welcome to the binance-futures-api wiki!
-
-# Home
-
-
 ## [Types](Types)
 * [tradeType](tradeType)
 
