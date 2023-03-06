@@ -3,10 +3,12 @@ Welcome to the binance-futures-api wiki!
 * [tradeType](tradeType)
 
 ## [Api](Api)
-* [getLeaderboardRank](getLeaderboardRank)
-* [getPositionStatus](getPositionStatus)
+* [currency](currency)
 * [getAssetLogo](getAssetLogo)
-* [Currency](Currency)
+* [getOtherLeaderboardBaseInfo](getOtherLeaderboardBaseInfo)
 * [getOtherPerformance](getOtherPerformance)
 * [getOtherPosition](getOtherPosition)
-* [getOtherLeaderboardBaseInfo](getOtherLeaderboardBaseInfo)
+* [getLeaderboardRank](getLeaderboardRank)
+* [getPositionStatus](getPositionStatus)
+
+
