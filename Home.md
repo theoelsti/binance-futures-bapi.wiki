@@ -2,10 +2,10 @@ Welcome to the binance-futures-api wiki!
 
 # Home
 
-***
-## Parameters Models
+
+## [Models](Models)
 * [tradeType](tradeType)
 
-## API
-***
+## [Api](Api)
 * Leaderboard
+* Position Status
