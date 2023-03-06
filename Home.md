@@ -8,4 +8,4 @@ Welcome to the binance-futures-api wiki!
 
 ## [Api](Api)
 * [Leaderboard](Leaderboard)
-* [Position Status](Position Status)
+* [PositionStatus](PositionStatus)
