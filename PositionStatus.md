@@ -6,7 +6,7 @@
 > This request return the global situation of a Trader
 
 
-## Parameters : 
+## Parameters
 ```
 {
     "tradeType": "PERPETUAL",
@@ -22,7 +22,7 @@ Explained [here](tradeType)
 
 A list of the user's encryptedUid you want
 
-## Response : 
+## Response 
 
 ```
 {
