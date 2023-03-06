@@ -3,7 +3,7 @@ Welcome to the binance-futures-api wiki!
 # Home
 
 
-## [Models](Models)
+## [Types](Types)
 * [tradeType](tradeType)
 
 ## [Api](Api)
