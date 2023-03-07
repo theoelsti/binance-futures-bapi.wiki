@@ -3,7 +3,7 @@
 | -------- | -------- | -------- |
 | HTTP     | POST     | https://www.binance.com/bapi/futures/v2/public/future/leaderboard/getOtherPerformance    |
 
-
+This request is used to get a trader performances in every possible timeframe. 
 
 ## Parameters :  
 ```
