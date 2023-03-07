@@ -12,10 +12,11 @@
     "tradeType": "PERPETUAL"
 }
 ``` 
-### 1 
-Lorem Ipsum
-### 2 
-Lorem Ipsum
+### encryptedUid 
+Explained [here](encryptedUid)
+### tradeType 
+Explained [here](tradeType)
+
 
 ## Response : 
 ### otherPositionRetList
