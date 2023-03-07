@@ -1,8 +1,8 @@
 # Properties
-| Type| Usage|
-| -------- | -------- 
-| PERPETUAL | Get trades with a higher leverage (up to 125x)
-| DELIVERY| Get trades with a lower leverage (up to 20x)
+|Type| Value| Usage|
+|--------| -------- | -------- 
+|STRING| PERPETUAL | Get trades with a higher leverage (up to 125x)
+|STRING| DELIVERY| Get trades with a lower leverage (up to 20x)
 
 ***
 The perpetual futures have higher risks and opportunities for speculations.
