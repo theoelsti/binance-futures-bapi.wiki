@@ -39,3 +39,38 @@ This request is used to get the best trading stategies
 |stopUpperLimit | string | The upper stop-loss limit of the strategy|
 |baseAsset | string | The base asset of the trading pair|
 |quoteAsset | string | The quote asset of the trading pair|
+
+## Example : 
+```
+{
+    "code": "000000",
+    "message": null,
+    "messageDetail": null,
+    "data": [
+        {
+            "symbol": "GMTBUSD",
+            "copyCount": 10446,
+            "roi": "879.59",
+            "pnl": "7732.09124637",
+            "runningTime": 24918834,
+            "strategyId": 338543,
+            "strategyType": 1,
+            "direction": 0,
+            "userId": 443269097,
+            "strategyParams": {
+                "type": "ARITH",
+                "lowerLimit": "1.4200",
+                "upperLimit": "1.7450",
+                "gridCount": 5,
+                "triggerPrice": null,
+                "stopLowerLimit": null,
+                "stopUpperLimit": null,
+                "baseAsset": "GMT",
+                "quoteAsset": "BUSD"
+            }
+        },
+],
+    "total": 32963,
+    "success": true
+}
+```
