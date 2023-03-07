@@ -5,6 +5,13 @@
 This request is used to get the best trading stategies
 
 ## Parameters :  
+| Name         | Type   | Description                                 |
+|--------------|--------|---------------------------------------------|
+| strategyType | number | Indicates the type of strategy being used.   |
+| sort         | string | Indicates the field used to sort the results. Learn more [here](statisticsType) |
+| page         | number | Indicates the page number of the results     |
+| rows         | number | Indicates the number of rows to be returned  |
+
 ```
 {
 "strategyType": 1,
@@ -13,6 +20,7 @@ This request is used to get the best trading stategies
 "rows": 10
 }
 ```
+
 ## Reponse
 |Name | Type | Description |
 |-----|------|-------------|
