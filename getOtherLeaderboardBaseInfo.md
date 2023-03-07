@@ -16,6 +16,21 @@ Explained [here](encryptedUid)
 
 ## Response : 
 
+| Name                   | Type    | Description                                                                                                                |
+|------------------------|---------|----------------------------------------------------------------------------------------------------------------------------|
+| deliveryPositionShared | boolean | Indicates if the trader shares their delivery position                                                                     |
+| followerCount          | integer | The number of followers the trader has on the platform                                                                      |
+| followingCount         | integer | The number of people the trader is following on the platform                                                                |
+| introduction           | string  | The introduction or description of the trader on the platform                                                              |
+| isTwTrader             | boolean | Indicates if the trader is a verified Tradewagon trader                                                                      |
+| nickName               | string  | The nickname of the trader on the leaderboard                                                                              |
+| openId                 | string  | The unique identifier of the trader on the platform                                                                          |
+| portfolioId            | string  | The unique identifier of the trader's portfolio on the platform (null if not applicable)                                    |
+| positionShared         | boolean | Indicates if the trader shares their position                                                                               |
+| twShared               | boolean | Indicates if the trader shares their Tradewagon account                                                                      |
+| twitterUrl             | string  | The URL of the trader's Twitter profile                                                                                     |
+| userPhotoUrl           | string  | The URL of the trader's profile picture                                                                                     |
+## Example 
 ```
 {
     "code": "000000",
@@ -38,18 +53,3 @@ Explained [here](encryptedUid)
     "success": true
 }
 ```
-
-| Name                   | Type    | Description                                                                                                                |
-|------------------------|---------|----------------------------------------------------------------------------------------------------------------------------|
-| deliveryPositionShared | boolean | Indicates if the trader shares their delivery position                                                                     |
-| followerCount          | integer | The number of followers the trader has on the platform                                                                      |
-| followingCount         | integer | The number of people the trader is following on the platform                                                                |
-| introduction           | string  | The introduction or description of the trader on the platform                                                              |
-| isTwTrader             | boolean | Indicates if the trader is a verified Tradewagon trader                                                                      |
-| nickName               | string  | The nickname of the trader on the leaderboard                                                                              |
-| openId                 | string  | The unique identifier of the trader on the platform                                                                          |
-| portfolioId            | string  | The unique identifier of the trader's portfolio on the platform (null if not applicable)                                    |
-| positionShared         | boolean | Indicates if the trader shares their position                                                                               |
-| twShared               | boolean | Indicates if the trader shares their Tradewagon account                                                                      |
-| twitterUrl             | string  | The URL of the trader's Twitter profile                                                                                     |
-| userPhotoUrl           | string  | The URL of the trader's profile picture                                                                                     |
