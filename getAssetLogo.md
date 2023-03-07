@@ -3,6 +3,7 @@
 | -------- | -------- | -------- |
 | HTTP     | GET| https://www.binance.com/bapi/asset/v1/public/asset-service/product/currency    |
 
+This request returns a huge list of evey fiat and crypto assets listed on binance with its logo.
 
 ##### Response : 
 
