@@ -25,3 +25,8 @@ This request returns a huge list of evey fiat and crypto assets listed on binanc
     "success": true
 }
 ```
+## data
+| Name     | Type   | Description                                          |
+|----------|--------|------------------------------------------------------|
+| asset    | string | The asset symbol for the given leaderboard position |
+| pic      | string | The URL of the asset's icon                           |
