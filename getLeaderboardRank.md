@@ -26,6 +26,26 @@ Changes the results from **R**eturn **O**n **I**nvestment (%) to **P**rofits '**
 ### tradeType
 Explained [Here ](tradeType)
 ## Response
+| Name          | Type       | Nullable | Description                                               |
+|---------------|------------|----------|-----------------------------------------------------------|
+| futureUid     | string     | Yes      | Unique identifier of the future account                   |
+| nickName      | string     | No       | Nickname of the trader                                     |
+| userPhotoUrl  | string     | No       | URL of the trader's profile picture                        |
+| rank          | integer    | No       | Rank of the trader in the leaderboard                      |
+| pnl           | float      | No       | Profit and loss of the trader's position                    |
+| roi           | float      | No       | Return on investment of the trader's position               |
+| positionShared| boolean    | No       | Indicates whether the trader shares their position or not   |
+| twitterUrl    | string     | Yes      | URL of the trader's Twitter account, null if not available  |
+| encryptedUid  | string     | No       | Encrypted identifier of the trader's account                |
+| updateTime    | integer    | No       | Timestamp of the last update in milliseconds               |
+| followerCount | integer    | No       | Number of followers the trader has                          |
+| twShared      | boolean    | Yes      | Indicates whether the trader shares their profile on Tw      |
+| isTwTrader    | boolean    | No       | Indicates whether the trader is registered on Tw            |
+| openId        | string     | No       | Open identifier of the trader's account                     |
+
+
+
+## Example
 > This is just an example user. 
 ```
 {
