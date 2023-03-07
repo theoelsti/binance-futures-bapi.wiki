@@ -1,6 +1,7 @@
 Welcome to the binance-futures-api wiki!
 ## [Types](Types)
 * [tradeType](tradeType)
+* [getLeaderboardRank](getLeaderboardRank)
 
 ## [Api](Api)
 * [getAssetLogo](getAssetLogo)
