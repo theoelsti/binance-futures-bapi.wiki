@@ -19,6 +19,29 @@ Explained [here](tradeType)
 
 ## Response : 
 
+### performanceRetList
+
+| Name               | Type    | Description                                                                     |
+|--------------------|---------|---------------------------------------------------------------------------------|
+| periodType | string  | The period type for which the performance data is provided (e.g. DAILY, WEEKLY) |
+| statisticsType | string | The type of statistic for which the performance data is provided (e.g. ROI)    |
+|value | float | The value of the statistic for the given period and statistic type            |
+| rank | integer | The rank of the user based on the given period and statistic type              |
+
+
+
+### periodType
+Explained [here](periodType)
+
+### statisticsType
+Explained [here](statisticsType)
+## data
+| Name               | Type    | Description                                                                     |
+|--------------------|---------|---------------------------------------------------------------------------------|
+| lastTradeTime | integer | The timestamp of the last trade made by the user on the leaderboard            |
+
+## Example : 
+
 ```
 {
     "code": "000000",
@@ -38,9 +61,3 @@ Explained [here](tradeType)
     "success": true
 }
 ```
-## performanceRetList
-Explained [here](performanceRetList)
-## data
-| Name               | Type    | Description                                                                     |
-|--------------------|---------|---------------------------------------------------------------------------------|
-| lastTradeTime | integer | The timestamp of the last trade made by the user on the leaderboard            |
