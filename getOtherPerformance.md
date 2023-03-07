@@ -38,4 +38,9 @@ Explained [here](tradeType)
     "success": true
 }
 ```
-The data returned is explained [here](performanceRetList)
+## performanceRetList
+Explained [here](performanceRetList)
+## data
+| Name               | Type    | Description                                                                     |
+|--------------------|---------|---------------------------------------------------------------------------------|
+| lastTradeTime | integer | The timestamp of the last trade made by the user on the leaderboard            |
