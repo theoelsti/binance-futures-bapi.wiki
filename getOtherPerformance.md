@@ -35,7 +35,7 @@ Explained [here](periodType)
 
 ### statisticsType
 Explained [here](statisticsType)
-## data
+### data
 | Name               | Type    | Description                                                                     |
 |--------------------|---------|---------------------------------------------------------------------------------|
 | lastTradeTime | integer | The timestamp of the last trade made by the user on the leaderboard            |
