@@ -22,7 +22,17 @@ Explained [here](tradeType)
 
 A list of the user's encryptedUid you want
 
-## Response 
+
+## Reponse 
+| Name           | Type    | Nullable | Description                                  |
+|----------------|---------|----------|----------------------------------------------|
+| futureUid      | string  | Yes      | Unique identifier of the user's futures account |
+| encryptedUid   | string  | No       | Encrypted user ID                             |
+| positionShared | boolean | No       | Indicates whether the user's position is shared |
+| hasPosition    | boolean | No       | Indicates whether the user has a position      |
+| lastTradeTime  | long    | Yes      | The timestamp of the user's last trade         |
+
+## Example
 
 ```
 {
