@@ -15,4 +15,4 @@ Welcome to the binance-futures-api wiki!
 * [getLeaderboardRank](getLeaderboardRank)
 * [getPositionStatus](getPositionStatus)
 * [isBlacklist](isBlacklist)
-
+* [queryTopStrategy](queryTopStrategy)
