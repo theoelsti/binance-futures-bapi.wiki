@@ -5,9 +5,15 @@
 
 This request returns a huge list of evey fiat and crypto assets listed on binance with its logo.
 
-##### Response : 
-
+## Response : 
 > Returns Around 680 fiat&crypto logo
+
+| Name     | Type   | Description                                          |
+|----------|--------|------------------------------------------------------|
+| asset    | string | The asset symbol for the given leaderboard position |
+| pic      | string | The URL of the asset's icon                           |
+
+## Example
 ```
 {
     "code": "000000",
@@ -25,8 +31,4 @@ This request returns a huge list of evey fiat and crypto assets listed on binanc
     "success": true
 }
 ```
-## data
-| Name     | Type   | Description                                          |
-|----------|--------|------------------------------------------------------|
-| asset    | string | The asset symbol for the given leaderboard position |
-| pic      | string | The URL of the asset's icon                           |
+
