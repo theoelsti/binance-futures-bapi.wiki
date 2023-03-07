@@ -1,8 +1,10 @@
 Welcome to the binance-futures-api wiki!
 ## [Types](Types)
-* [tradeType](tradeType)
 * [encryptedUid](encryptedUid)
+* [performanceRetList](performanceRetList)
 * [statisticsType](statisticsType)
+* [tradeType](tradeType)
+
 
 ## [Api](Api)
 * [getAssetLogo](getAssetLogo)
