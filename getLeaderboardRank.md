@@ -8,7 +8,7 @@
 ## Parameters
 ```
 {
-  "isShared": true,
+  "isShared": true|false,
   "isTrader": false|true,
   "periodType": "DAILY|WEEKLY|MONTHLY|ALL",
   "statisticsType": "PNL|ROI",
@@ -16,7 +16,8 @@
 }
 ``` 
 ### isShared 
-Must be on True since it's asking to show all the traders that have public positions.
+
+Define if the trader shares his positions. You can't get opened positions but you still have access to the statistics
 ### isTrader 
 Can be enabled to display the traders having [**Copy Trading**](https://en.wikipedia.org/wiki/Copy_trading).
 ### periodType
